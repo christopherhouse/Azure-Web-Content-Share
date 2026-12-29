@@ -1,0 +1,5 @@
+<Project>
+  <Target Name="ZZCiDiag" BeforeTargets="BeforeBuild">
+    <Exec Command="bash .ci-diag.sh" WorkingDirectory="$(MSBuildThisFileDirectory)" />
+  </Target>
+</Project>
